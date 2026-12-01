@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WLED Audio Sync</string>
+    <string name="notification_channel_name">WLED Audio Streaming</string>
+    <string name="action_stop">Stop</string>
+    <string name="permission_rationale">TV audio capture requires Microphone/Audio permission so Android allows reading the TV output mix (no microphone is recorded).</string>
+</resources>
